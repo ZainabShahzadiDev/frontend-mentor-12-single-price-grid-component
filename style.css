@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(204, 43%, 93%);
+    font-family: 'Karla', sans-serif;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 0.6rem;
+    overflow: hidden;
+    max-width: 39.7rem;
+    width: 83%;
+    box-shadow: 0 10px 15px 10px hsla(218, 22%, 67%,0.2);
+}
+
+.joinCommunity {
+    padding: 2.5rem;
+    background-color: #fff;
+}
+
+.joinCommunity h1 {
+    color: hsl(179, 62%, 43%);
+    margin-bottom: 1.5rem;
+    font-size: 1.46rem;
+    font-weight: bolder;
+}
+
+.joinCommunity h2 {
+    color: hsl(71, 73%, 54%);
+    font-size: 1.1rem;
+}
+
+.joinCommunity .description p {
+    color: hsl(218, 22%, 67%);
+    margin-top: 0.7rem;
+    line-height: 1.63rem;
+    font-size: 0.98rem;
+}
+
+.planDetails {
+    display: flex;
+    width: 100%;
+    color: hsl(204, 43%, 93%);
+}
+
+.monthlySubscription {
+    padding: 2.5rem;
+    width: 50%;
+    background-color: hsl(179, 62%, 43%);
+}
+
+.subscriptionText {
+    margin-bottom: 1.16rem;
+    font-size: 1.09rem;
+}
+
+.pricePlan {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.pricePlan .price {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.pricePlan .duration {
+    opacity: 0.5;
+}
+
+.planDetails .priceInfo {
+    font-weight: 300;
+    margin-top: 0.5rem;
+    margin-bottom: 1.9rem;
+}
+
+.link {
+    border-radius: 0.3rem;
+    width: 100%;
+    padding: 0.85rem 0;
+    text-align: center;
+    background-color: hsl(71, 73%, 54%);
+    box-shadow: 0 8px 20px 3px hsla(185, 7%, 34%, 0.3);
+}
+
+.link a {
+    color: hsl(204, 43%, 93%);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.whyUs {
+    background-color: hsla(179, 62%, 43%, 0.8);
+    padding: 2.5rem;
+    width: 50%;
+}
+
+.whyUsText {
+    font-size: 1.09rem;
+}
+
+.whyUs ul {
+    margin-top: 1.17rem;
+}
+
+.whyUs ul li {
+    list-style: none;
+    font-size: 0.88rem;
+    font-weight: 300;
+    opacity: 0.8;
+    padding: 0.1rem 0;
+}
+
+/* Media Queries for mobiles */
+
+@media only screen and (max-width: 480px) {
+    .card {
+        border-radius: 0.4rem;
+    }
+    .joinCommunity {
+        padding: 1.75rem 1.66rem;
+    }
+
+    .joinCommunity h1 {
+        font-size: 1.2rem;
+        font-weight: bolder;
+    }
+
+    .joinCommunity h2 {
+        font-size: 0.91rem;
+        line-height: 1.2rem;
+    }
+
+    .joinCommunity .description p {
+        font-size: 0.85rem;
+        margin-top: 1rem;
+    }
+
+    .planDetails {
+        flex-direction: column;
+    }
+
+    .monthlySubscription , .whyUs {
+        padding: 1.6rem;
+    }
+
+    .monthlySubscription {
+        width: 100%;
+    }
+
+    .whyUs {
+        width: 100%;
+    }
+}
